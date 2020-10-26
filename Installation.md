@@ -63,5 +63,8 @@ volumes:
 
 ## Installation manuelle
 
-Il est fortement recommendé d'utiliser l'image Docker mais si vous voulez vraiment héberger vous-même l'application dans un serveur Apache, vous pourrez trouver quelques indications dans le fichier [Install.fr.md](../blob/master/INSTALL.fr.md)
+Il est fortement recommendé d'utiliser l'image Docker mais si vous voulez vraiment héberger vous-même l'application dans un serveur Apache, vous pourrez trouver quelques indications dans le fichier [Install.fr.md](../blob/master/INSTALL.fr.md).
+
+Ceci dit, il est aussi possible de répliquer la configuration du serveur inclus dans l'image en inspectant les fichier de build de l'image.  
+Pour plus de détails, veuillez-vous référer au répertoire [`docker/dist`](../blob/docker/dist).
 
