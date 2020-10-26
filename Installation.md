@@ -8,6 +8,10 @@ En théorie ce n'est pas obligé de faire tourner ça sur un serveur Apache mais
 
 Le plus simple, c'est aussi de tout servir via des container Docker.
 
+- [Image docker](#image-docker)
+- [Dépendances](#dépendances)
+- [Installation manuelle](#installation-manuelle)
+
 ## Image docker
 
 L'application est packagée dans une image docker:  
