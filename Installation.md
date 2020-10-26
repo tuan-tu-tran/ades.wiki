@@ -61,4 +61,7 @@ volumes:
   mysql_data:
 ```
 
+## Installation manuelle
+
+Il est fortement recommendé d'utiliser l'image Docker mais si vous voulez vraiment héberger vous-même l'application dans un serveur Apache, vous pourrez trouver quelques indications dans le fichier [Install.fr.md](../blob/master/INSTALL.fr.md)
 
